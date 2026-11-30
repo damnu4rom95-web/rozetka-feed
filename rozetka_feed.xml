@@ -17,7 +17,6 @@
       <category id="7" rz_id="4673839">Автомобільні кріплення</category>
       <category id="8" rz_id="4653507">Захист двигуна</category>
       <category id="9" rz_id="4632754">Підкрилки</category>
-      <category id="10" rz_id="4675115">Перемикачі повітряного потоку та температури</category>
     </categories>
     <offers>
     <offer id="3153862355" available="true">
@@ -184,7 +183,6 @@
       <picture>https://images.prom.ua/FXYg-PU5F47SklmVLs5ug4Hg1JSVnxBjw2izB27-RX8=/7637431420_reingard-rg110338-nakladka.jpg</picture>
       <picture>https://images.prom.ua/iLDJT966L-WW64BLQ44V-XWz5XB43vS8UmawWvEasy0=/7637431421_reingard-rg110338-nakladka.jpg</picture>
       <picture>https://images.prom.ua/2wi8HdlBiWsSBZOHvM6tQpzdlXvvoq_i_1GltB-A3R8=/7637431422_reingard-rg110338-nakladka.jpg</picture>
-      <picture>https://images.prom.ua/mLlQMgeS2WcgswdFEWAZ9PuIYRx20FdvbA-ZbBIDGBU=/7637431423_reingard-rg110338-nakladka.jpg</picture>
       <vendor>REINGARD</vendor>
       <article>RG110338</article>
       <stock_quantity>1</stock_quantity>
@@ -1998,30 +1996,6 @@
       <param name="Каталожний номер">51118064979</param>
       <param name="Артикул виробника">RG110146</param>
       <param name="Країна-виробник">Китай</param>
-    </offer>
-    <offer id="3268180406" available="true">
-      <url>https://cs4199358.prom.ua/p3268180406-zaslonka-vozdushnaya-nizhnyaya.html</url>
-      <price>7000</price>
-      <currencyId>UAH</currencyId>
-      <categoryId>10</categoryId>
-      <picture>https://images.prom.ua/JqUcVPb8CHpVBccUjQKvMTdnsECd8TEmczpE4BJszg4=/7872072285_zaslonka-vozdushnaya-nizhnyaya.jpg</picture>
-      <vendor>BMW</vendor>
-      <article>51749465533</article>
-      <stock_quantity>1</stock_quantity>
-      <name>Жалюзи радиатора нижние с электроприводом BMW X5 G05 б/у (51749465533)</name>
-      <name_ua>Жалюзі радіатора нижні з електроприводом BMW X5 G05 б/в (51749465533)</name_ua>
-      <description><![CDATA[<p>Нижняя воздушная заслонка (активные жалюзи радиатора) с электромотором для BMW X5 G05. Оригинальная деталь BMW, б/у, в рабочем состоянии.</p><p>Заслонка стоит в нижней части переднего бампера за решеткой воздухозаборника. Она открывается и закрывается по команде блока управления и регулирует поток воздуха к радиаторам: при прогреве и на трассе закрыта, при нагрузке и в жару открывается. Если ламели сломаны или заклинили, двигатель может перегреваться или долго прогреваться, а на панели появляются ошибки системы охлаждения.</p><ul><li>Производитель: BMW</li><li>Каталожный номер (OEM): 51749465533</li><li>Новый номер: 51745A29C48</li><li>Тип запчасти: оригинал</li><li>Состояние: б/у</li></ul><p>Перед заказом рекомендуем сверить каталожный номер по VIN коду автомобиля.</p>]]></description>
-      <description_ua><![CDATA[<p>Нижня повітряна заслінка (активні жалюзі радіатора) з електромотором для BMW X5 G05. Оригінальна деталь BMW, вживана, у робочому стані.</p><p>Заслінка стоїть у нижній частині переднього бампера за решіткою повітрозабірника. Вона відкривається і закривається за командою блока керування та регулює потік повітря до радіаторів: під час прогріву та на трасі закрита, під навантаженням і в спеку відкривається. Якщо ламелі зламані або заклинили, двигун може перегріватися або довго прогріватися, а на панелі з'являються помилки системи охолодження.</p><ul><li>Виробник: BMW</li><li>Каталожний номер (OEM): 51749465533</li><li>Новий номер: 51745A29C48</li><li>Тип запчастини: оригінал</li><li>Стан: вживана</li></ul><p>Перед замовленням рекомендуємо звірити каталожний номер за VIN кодом автомобіля.</p>]]></description_ua>
-      <param name="Марка авто">BMW</param>
-      <param name="Модель авто">X5</param>
-      <param name="Кузов">G05</param>
-      <param name="Тип запчастини">Оригінал</param>
-      <param name="Тип транспорту">Легковий</param>
-      <param name="Розташування">Передній</param>
-      <param name="Стан">Вживаний</param>
-      <param name="Каталожний номер">51749465533</param>
-      <param name="Крос номер">51745A29C48</param>
-      <param name="Країна-виробник">Німеччина</param>
     </offer>
     </offers>
   </shop>
