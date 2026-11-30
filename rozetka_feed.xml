@@ -1131,32 +1131,6 @@
       <param name="Артикул виробника">RG110264</param>
       <param name="Країна-виробник">Китай</param>
     </offer>
-    <offer id="3161181698" available="true">
-      <url>https://cs4199358.prom.ua/p3161181698-reingard-rg110150-dempfer.html</url>
-      <price>1250</price>
-      <currencyId>UAH</currencyId>
-      <categoryId>5</categoryId>
-      <picture>https://images.prom.ua/7XKisU1ka1PGbG0zzQTS71elCrTsZuDntkdF2-UqXLg=/7639214423_reingard-rg110150-dempfer.jpg</picture>
-      <vendor>REINGARD</vendor>
-      <article>RG110150</article>
-      <stock_quantity>1</stock_quantity>
-      <name>Демпфер переднего бампера REINGARD RG110150 для BMW 5 G30 M Paket (51118067656)</name>
-      <name_ua>Демпфер переднього бампера REINGARD RG110150 для BMW 5 G30 M Paket (51118067656)</name_ua>
-      <description><![CDATA[<p>Демпфер переднего бампера REINGARD RG110150 для автомобилей BMW 5 серии G30 в комплектации M Paket. Деталь устанавливается на штатное место без доработок и подходит для замены поврежденной, изношенной или отсутствующей запчасти.</p><ul><li>Производитель: REINGARD</li><li>Артикул производителя: RG110150</li><li>Каталожный номер (OEM): 51118067656</li><li>Тип запчасти: аналог</li><li>Состояние: новая</li></ul><p>Перед заказом рекомендуем сверить каталожный номер по VIN коду автомобиля.</p>]]></description>
-      <description_ua><![CDATA[<p>Демпфер переднього бампера REINGARD RG110150 для автомобілів BMW 5 серії G30 у комплектації M Paket. Деталь встановлюється на штатне місце без доробок і підходить для заміни пошкодженої, зношеної або відсутньої запчастини.</p><ul><li>Виробник: REINGARD</li><li>Артикул виробника: RG110150</li><li>Каталожний номер (OEM): 51118067656</li><li>Тип запчастини: аналог</li><li>Стан: нова</li></ul><p>Перед замовленням рекомендуємо звірити каталожний номер за VIN кодом автомобіля.</p>]]></description_ua>
-      <param name="Марка авто">BMW</param>
-      <param name="Модель авто">5 Series</param>
-      <param name="Кузов">G30</param>
-      <param name="Комплектація">M Paket</param>
-      <param name="Тип запчастини">Аналог</param>
-      <param name="Тип транспорту">Легковий</param>
-      <param name="Тип">Абсорбери бампера</param>
-      <param name="Розташування">Передній</param>
-      <param name="Стан">Новий</param>
-      <param name="Каталожний номер">51118067656</param>
-      <param name="Артикул виробника">RG110150</param>
-      <param name="Країна-виробник">Китай</param>
-    </offer>
     <offer id="3161189308" available="true">
       <url>https://cs4199358.prom.ua/p3161189308-reingard-rg110071-usilitel.html</url>
       <price>3700</price>
