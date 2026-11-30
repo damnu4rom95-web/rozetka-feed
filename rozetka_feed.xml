@@ -1689,6 +1689,32 @@
       <param name="Артикул виробника">RG110388</param>
       <param name="Країна-виробник">Китай</param>
     </offer>
+    <offer id="3161205432" available="true">
+      <url>https://cs4199358.prom.ua/p3161205432-reingard-rg110232-nakladka.html</url>
+      <price>2480</price>
+      <currencyId>UAH</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https://images.prom.ua/Enb0daWKddyv1uRd-5KLScynOgYbCyWvpBKqVZP9EJY=/7639282251_reingard-rg110232-nakladka.jpg</picture>
+      <vendor>REINGARD</vendor>
+      <article>RG110232</article>
+      <stock_quantity>2</stock_quantity>
+      <name>Накладка переднего бампера REINGARD RG110232 для BMW X5 G05 (51118099662)</name>
+      <name_ua>Накладка переднього бампера REINGARD RG110232 для BMW X5 G05 (51118099662)</name_ua>
+      <description><![CDATA[<p>Накладка переднего бампера REINGARD RG110232 для автомобилей BMW X5 G05. Деталь устанавливается на штатное место без доработок и подходит для замены поврежденной, изношенной или отсутствующей запчасти.</p><ul><li>Производитель: REINGARD</li><li>Артикул производителя: RG110232</li><li>Каталожный номер (OEM): 51118099662</li><li>Тип запчасти: аналог</li><li>Состояние: новая</li></ul><p>Перед заказом рекомендуем сверить каталожный номер по VIN коду автомобиля.</p>]]></description>
+      <description_ua><![CDATA[<p>Накладка переднього бампера REINGARD RG110232 для автомобілів BMW X5 G05. Деталь встановлюється на штатне місце без доробок і підходить для заміни пошкодженої, зношеної або відсутньої запчастини.</p><ul><li>Виробник: REINGARD</li><li>Артикул виробника: RG110232</li><li>Каталожний номер (OEM): 51118099662</li><li>Тип запчастини: аналог</li><li>Стан: нова</li></ul><p>Перед замовленням рекомендуємо звірити каталожний номер за VIN кодом автомобіля.</p>]]></description_ua>
+      <param name="Марка авто">BMW</param>
+      <param name="Модель авто">X5</param>
+      <param name="Кузов">G05</param>
+      <param name="Тип запчастини">Аналог</param>
+      <param name="Тип транспорту">Легковий</param>
+      <param name="Тип">Накладки на бампер</param>
+      <param name="Розташування">Передній</param>
+      <param name="Колір">Чорний</param>
+      <param name="Стан">Новий</param>
+      <param name="Каталожний номер">51118099662</param>
+      <param name="Артикул виробника">RG110232</param>
+      <param name="Країна-виробник">Китай</param>
+    </offer>
     <offer id="3161205563" available="true">
       <url>https://cs4199358.prom.ua/p3161205563-reingard-rg110027-zaschita.html</url>
       <price>7200</price>
