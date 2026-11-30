@@ -76,7 +76,7 @@
       <price>1200</price>
       <currencyId>UAH</currencyId>
       <categoryId>6</categoryId>
-      <picture>https://images.prom.ua/S6VFf6FtyxPOD9R0Sfc4FvFHK3T4-jcjv9BGCjtP8Wo=/7637454043_reingard-rg110357-reshetka.jpg</picture>
+      <picture>https://images.prom.ua/rABEA-ahbj_amTBA6j67YWCC2ShurKUzjHLM6fOZLSw=/7936269464_reingard-rg110357-reshetka.jpg</picture>
       <vendor>REINGARD</vendor>
       <article>RG110357</article>
       <stock_quantity>1</stock_quantity>
@@ -260,7 +260,7 @@
       <price>1200</price>
       <currencyId>UAH</currencyId>
       <categoryId>6</categoryId>
-      <picture>https://images.prom.ua/Vba6s6iwVos0-ETK2RtsG5njMnAjq19Jiw7eoCGSFQc=/7637416533_reingard-rg110305-reshetka.jpg</picture>
+      <picture>https://images.prom.ua/xTkruHvrSIpGS4whx-W5halQVTm5mbCKf1Y1m_R7Mkc=/7936273227_reingard-rg110305-reshetka.jpg</picture>
       <vendor>REINGARD</vendor>
       <article>RG110305</article>
       <stock_quantity>1</stock_quantity>
@@ -286,7 +286,7 @@
       <price>1200</price>
       <currencyId>UAH</currencyId>
       <categoryId>6</categoryId>
-      <picture>https://images.prom.ua/Vba6s6iwVos0-ETK2RtsG5njMnAjq19Jiw7eoCGSFQc=/7637416533_reingard-rg110304-reshetka.jpg</picture>
+      <picture>https://images.prom.ua/xTkruHvrSIpGS4whx-W5halQVTm5mbCKf1Y1m_R7Mkc=/7936273227_reingard-rg110304-reshetka.jpg</picture>
       <vendor>REINGARD</vendor>
       <article>RG110304</article>
       <stock_quantity>1</stock_quantity>
@@ -332,33 +332,6 @@
       <param name="Стан">Новий</param>
       <param name="Каталожний номер">51125A697D4</param>
       <param name="Артикул виробника">RG110294</param>
-      <param name="Країна-виробник">Китай</param>
-    </offer>
-    <offer id="3153995254" available="true">
-      <url>https://cs4199358.prom.ua/p3153995254-reingard-rg110248-obramlenie.html</url>
-      <price>900</price>
-      <currencyId>UAH</currencyId>
-      <categoryId>3</categoryId>
-      <picture>https://images.prom.ua/LXmyKslSFKbD2MK4rL1LyVMNAIz684LsmhZyO11k3sI=/7637412678_reingard-rg110248-obramlenie.jpg</picture>
-      <vendor>REINGARD</vendor>
-      <article>RG110248</article>
-      <stock_quantity>1</stock_quantity>
-      <name>Обрамление воздуховода переднего бампера правое REINGARD RG110248 для BMW 5 G30 Basis (51119463480)</name>
-      <name_ua>Обрамлення повітроводу переднього бампера праве REINGARD RG110248 для BMW 5 G30 Basis (51119463480)</name_ua>
-      <description><![CDATA[<p>Обрамление воздуховода переднего бампера правое REINGARD RG110248 для автомобилей BMW 5 серии G30 в комплектации Basis. Деталь устанавливается на штатное место без доработок и подходит для замены поврежденной, изношенной или отсутствующей запчасти.</p><ul><li>Производитель: REINGARD</li><li>Артикул производителя: RG110248</li><li>Каталожный номер (OEM): 51119463480</li><li>Тип запчасти: аналог</li><li>Состояние: новая</li></ul><p>Перед заказом рекомендуем сверить каталожный номер по VIN коду автомобиля.</p>]]></description>
-      <description_ua><![CDATA[<p>Обрамлення повітроводу переднього бампера праве REINGARD RG110248 для автомобілів BMW 5 серії G30 у комплектації Basis. Деталь встановлюється на штатне місце без доробок і підходить для заміни пошкодженої, зношеної або відсутньої запчастини.</p><ul><li>Виробник: REINGARD</li><li>Артикул виробника: RG110248</li><li>Каталожний номер (OEM): 51119463480</li><li>Тип запчастини: аналог</li><li>Стан: нова</li></ul><p>Перед замовленням рекомендуємо звірити каталожний номер за VIN кодом автомобіля.</p>]]></description_ua>
-      <param name="Марка авто">BMW</param>
-      <param name="Модель авто">5 Series</param>
-      <param name="Кузов">G30</param>
-      <param name="Комплектація">Basis</param>
-      <param name="Тип запчастини">Аналог</param>
-      <param name="Тип транспорту">Легковий</param>
-      <param name="Тип">Накладки на бампер</param>
-      <param name="Розташування">Передній</param>
-      <param name="Сторона встановлення">Справа</param>
-      <param name="Стан">Новий</param>
-      <param name="Каталожний номер">51119463480</param>
-      <param name="Артикул виробника">RG110248</param>
       <param name="Країна-виробник">Китай</param>
     </offer>
     <offer id="3153995683" available="true">
@@ -702,31 +675,6 @@
       <param name="Стан">Новий</param>
       <param name="Каталожний номер">51117422226</param>
       <param name="Артикул виробника">RG110098</param>
-      <param name="Країна-виробник">Китай</param>
-    </offer>
-    <offer id="3161167083" available="true">
-      <url>https://cs4199358.prom.ua/p3161167083-reingard-rg110097-kronshtejn.html</url>
-      <price>2300</price>
-      <currencyId>UAH</currencyId>
-      <categoryId>4</categoryId>
-      <picture>https://images.prom.ua/mr6Kbub9HQOg-u-R8boKI7b59J8XP6os66DK3Ah8OQ8=/7639182063_reingard-rg110097-kronshtejn.jpg</picture>
-      <vendor>REINGARD</vendor>
-      <article>RG110097</article>
-      <stock_quantity>1</stock_quantity>
-      <name>Кронштейн усилителя переднего бампера левый REINGARD RG110097 для BMW 3 G20/G21 (51117422225)</name>
-      <name_ua>Кронштейн підсилювача переднього бампера лівий REINGARD RG110097 для BMW 3 G20/G21 (51117422225)</name_ua>
-      <description><![CDATA[<p>Кронштейн усилителя переднего бампера левый REINGARD RG110097 для автомобилей BMW 3 серии G20/G21. Деталь устанавливается на штатное место без доработок и подходит для замены поврежденной, изношенной или отсутствующей запчасти.</p><ul><li>Производитель: REINGARD</li><li>Артикул производителя: RG110097</li><li>Каталожный номер (OEM): 51117422225</li><li>Тип запчасти: аналог</li><li>Состояние: новая</li></ul><p>Перед заказом рекомендуем сверить каталожный номер по VIN коду автомобиля.</p>]]></description>
-      <description_ua><![CDATA[<p>Кронштейн підсилювача переднього бампера лівий REINGARD RG110097 для автомобілів BMW 3 серії G20/G21. Деталь встановлюється на штатне місце без доробок і підходить для заміни пошкодженої, зношеної або відсутньої запчастини.</p><ul><li>Виробник: REINGARD</li><li>Артикул виробника: RG110097</li><li>Каталожний номер (OEM): 51117422225</li><li>Тип запчастини: аналог</li><li>Стан: нова</li></ul><p>Перед замовленням рекомендуємо звірити каталожний номер за VIN кодом автомобіля.</p>]]></description_ua>
-      <param name="Марка авто">BMW</param>
-      <param name="Модель авто">3 Series</param>
-      <param name="Кузов">G20/G21</param>
-      <param name="Тип запчастини">Аналог</param>
-      <param name="Тип транспорту">Легковий</param>
-      <param name="Розташування">Передній</param>
-      <param name="Сторона встановлення">Зліва</param>
-      <param name="Стан">Новий</param>
-      <param name="Каталожний номер">51117422225</param>
-      <param name="Артикул виробника">RG110097</param>
       <param name="Країна-виробник">Китай</param>
     </offer>
     <offer id="3161169690" available="true">
@@ -1242,7 +1190,7 @@
       <picture>https://images.prom.ua/a9PVCHC1cSMH4TQC8k7yf_ZmeOQHjWj0YaesLaQ4kIk=/7639240062_reingard-rg110424-vozdushnyj.jpg</picture>
       <vendor>REINGARD</vendor>
       <article>RG110424</article>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>9</stock_quantity>
       <name>Воздушный дефлектор правый REINGARD RG110424 для BMW 5 G30/G31 (51747394666)</name>
       <name_ua>Повітряний дефлектор правий REINGARD RG110424 для BMW 5 G30/G31 (51747394666)</name_ua>
       <description><![CDATA[<p>Воздушный дефлектор правый REINGARD RG110424 для автомобилей BMW 5 серии G30/G31. Деталь устанавливается на штатное место без доработок и подходит для замены поврежденной, изношенной или отсутствующей запчасти.</p><ul><li>Производитель: REINGARD</li><li>Артикул производителя: RG110424</li><li>Каталожный номер (OEM): 51747394666</li><li>Тип запчасти: аналог</li><li>Состояние: новая</li></ul><p>Перед заказом рекомендуем сверить каталожный номер по VIN коду автомобиля.</p>]]></description>
@@ -1267,7 +1215,7 @@
       <picture>https://images.prom.ua/a9PVCHC1cSMH4TQC8k7yf_ZmeOQHjWj0YaesLaQ4kIk=/7639240062_reingard-rg110423-vozdushnyj.jpg</picture>
       <vendor>REINGARD</vendor>
       <article>RG110423</article>
-      <stock_quantity>11</stock_quantity>
+      <stock_quantity>10</stock_quantity>
       <name>Воздушный дефлектор левый REINGARD RG110423 для BMW 5 G30/G31 (51747394665)</name>
       <name_ua>Повітряний дефлектор лівий REINGARD RG110423 для BMW 5 G30/G31 (51747394665)</name_ua>
       <description><![CDATA[<p>Воздушный дефлектор левый REINGARD RG110423 для автомобилей BMW 5 серии G30/G31. Деталь устанавливается на штатное место без доработок и подходит для замены поврежденной, изношенной или отсутствующей запчасти.</p><ul><li>Производитель: REINGARD</li><li>Артикул производителя: RG110423</li><li>Каталожный номер (OEM): 51747394665</li><li>Тип запчасти: аналог</li><li>Состояние: новая</li></ul><p>Перед заказом рекомендуем сверить каталожный номер по VIN коду автомобиля.</p>]]></description>
@@ -1292,7 +1240,7 @@
       <picture>https://images.prom.ua/3sGvtNblory1Bb06U3fxbind9V4PSxWtm9ClaMt8Dro=/7639250318_reingard-rg110336-karkas.jpg</picture>
       <vendor>REINGARD</vendor>
       <article>RG110336</article>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
       <name>Каркас заднего бампера REINGARD RG110336 для BMW 3 G20 LCI M Paket (51128085498)</name>
       <name_ua>Каркас заднього бампера REINGARD RG110336 для BMW 3 G20 LCI M Paket (51128085498)</name_ua>
       <description><![CDATA[<p>Каркас заднего бампера REINGARD RG110336 для автомобилей BMW 3 серии G20 LCI в комплектации M Paket. Деталь устанавливается на штатное место без доработок и подходит для замены поврежденной, изношенной или отсутствующей запчасти.</p><ul><li>Производитель: REINGARD</li><li>Артикул производителя: RG110336</li><li>Каталожный номер (OEM): 51128085498</li><li>Тип запчасти: аналог</li><li>Состояние: новая</li></ul><p>Перед заказом рекомендуем сверить каталожный номер по VIN коду автомобиля.</p>]]></description>
@@ -1801,7 +1749,7 @@
       <picture>https://images.prom.ua/_4KIePyVvOc7srDxHFiNrkBnxLzJu_j0O6S6utK2te8=/7639284869_reingard-rg110083-kronshtejn.jpg</picture>
       <vendor>REINGARD</vendor>
       <article>RG110083</article>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>2</stock_quantity>
       <name>Кронштейн поперечины переднего бампера REINGARD RG110083 для BMW X5/X6/X7 G05/G06/G07 (51117421839)</name>
       <name_ua>Кронштейн поперечини переднього бампера REINGARD RG110083 для BMW X5/X6/X7 G05/G06/G07 (51117421839)</name_ua>
       <description><![CDATA[<p>Кронштейн поперечины переднего бампера REINGARD RG110083 для автомобилей BMW X5/X6/X7 G05/G06/G07. Деталь устанавливается на штатное место без доработок и подходит для замены поврежденной, изношенной или отсутствующей запчасти.</p><ul><li>Производитель: REINGARD</li><li>Артикул производителя: RG110083</li><li>Каталожный номер (OEM): 51117421839</li><li>Тип запчасти: аналог</li><li>Состояние: новая</li></ul><p>Перед заказом рекомендуем сверить каталожный номер по VIN коду автомобиля.</p>]]></description>
