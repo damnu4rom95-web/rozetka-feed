@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-23 12:00">
+<yml_catalog date="2026-12-10 15:10">
   <shop>
     <name>Rovex Parts Odessa</name>
     <company>Rovex Parts Odessa</company>
@@ -48,7 +48,7 @@
     </offer>
     <offer id="3153874096" available="true">
       <url>https://cs4199358.prom.ua/p3153874096-reingard-rg110387-kronshtejn.html</url>
-      <price>1400</price>
+      <price>1490</price>
       <currencyId>UAH</currencyId>
       <categoryId>7</categoryId>
       <picture>https://images.prom.ua/7XKitWPTCZYVbpYv_PeJRwuDzVfn_3d7IGdzdsbbPT0=/7637457808_reingard-rg110387-kronshtejn.jpg</picture>
@@ -73,7 +73,7 @@
     </offer>
     <offer id="3153877871" available="true">
       <url>https://cs4199358.prom.ua/p3153877871-reingard-rg110357-reshetka.html</url>
-      <price>1200</price>
+      <price>1690</price>
       <currencyId>UAH</currencyId>
       <categoryId>6</categoryId>
       <picture>https://images.prom.ua/rABEA-ahbj_amTBA6j67YWCC2ShurKUzjHLM6fOZLSw=/7936269464_reingard-rg110357-reshetka.jpg</picture>
@@ -98,7 +98,7 @@
     </offer>
     <offer id="3153883379" available="true">
       <url>https://cs4199358.prom.ua/p3153883379-reingard-rg110348-zaglushka.html</url>
-      <price>850</price>
+      <price>580</price>
       <currencyId>UAH</currencyId>
       <categoryId>2</categoryId>
       <picture>https://images.prom.ua/9PpU5xPA4VfQeexyFJn1zNfi0q8roFB44-5ODvwqLl4=/7637449550_reingard-rg110348-zaglushka.jpg</picture>
@@ -177,7 +177,7 @@
     </offer>
     <offer id="3153949780" available="true">
       <url>https://cs4199358.prom.ua/p3153949780-reingard-rg110338-nakladka.html</url>
-      <price>1800</price>
+      <price>1990</price>
       <currencyId>UAH</currencyId>
       <categoryId>3</categoryId>
       <picture>https://images.prom.ua/FXYg-PU5F47SklmVLs5ug4Hg1JSVnxBjw2izB27-RX8=/7637431420_reingard-rg110338-nakladka.jpg</picture>
@@ -232,7 +232,7 @@
     </offer>
     <offer id="3153978480" available="true">
       <url>https://cs4199358.prom.ua/p3153978480-reingard-rg110308-zaglushka.html</url>
-      <price>600</price>
+      <price>790</price>
       <currencyId>UAH</currencyId>
       <categoryId>2</categoryId>
       <picture>https://images.prom.ua/GiE0FWvAqAwNTKvhRWONk1q7F4rF54IlZf3xdWrmA5E=/7914867076_reingard-rg110308-zaglushka.jpg</picture>
@@ -257,7 +257,7 @@
     </offer>
     <offer id="3153983497" available="true">
       <url>https://cs4199358.prom.ua/p3153983497-reingard-rg110305-reshetka.html</url>
-      <price>1200</price>
+      <price>1140</price>
       <currencyId>UAH</currencyId>
       <categoryId>6</categoryId>
       <picture>https://images.prom.ua/xTkruHvrSIpGS4whx-W5halQVTm5mbCKf1Y1m_R7Mkc=/7936273227_reingard-rg110305-reshetka.jpg</picture>
@@ -283,7 +283,7 @@
     </offer>
     <offer id="3153986087" available="true">
       <url>https://cs4199358.prom.ua/p3153986087-reingard-rg110304-reshetka.html</url>
-      <price>1200</price>
+      <price>1140</price>
       <currencyId>UAH</currencyId>
       <categoryId>6</categoryId>
       <picture>https://images.prom.ua/xTkruHvrSIpGS4whx-W5halQVTm5mbCKf1Y1m_R7Mkc=/7936273227_reingard-rg110304-reshetka.jpg</picture>
@@ -417,7 +417,7 @@
     </offer>
     <offer id="3154001994" available="true">
       <url>https://cs4199358.prom.ua/p3154001994-reingard-rg110143-reshetka.html</url>
-      <price>1040</price>
+      <price>860</price>
       <currencyId>UAH</currencyId>
       <categoryId>1</categoryId>
       <picture>https://images.prom.ua/8gDYOhM1_n_zNaZ9DFMYsUY7kL6WV3n7oTiQdWneVjo=/7637393536_reingard-rg110143-reshetka.jpg</picture>
@@ -444,7 +444,7 @@
     </offer>
     <offer id="3154002328" available="true">
       <url>https://cs4199358.prom.ua/p3154002328-reingard-rg110142-reshetka.html</url>
-      <price>1040</price>
+      <price>860</price>
       <currencyId>UAH</currencyId>
       <categoryId>1</categoryId>
       <picture>https://images.prom.ua/8gDYOhM1_n_zNaZ9DFMYsUY7kL6WV3n7oTiQdWneVjo=/7637393536_reingard-rg110142-reshetka.jpg</picture>
@@ -471,7 +471,7 @@
     </offer>
     <offer id="3154004204" available="true">
       <url>https://cs4199358.prom.ua/p3154004204-reingard-rg110141-tsentralnaya.html</url>
-      <price>1150</price>
+      <price>780</price>
       <currencyId>UAH</currencyId>
       <categoryId>1</categoryId>
       <picture>https://images.prom.ua/FayubI7UWWQa0RHzzQIrA3etlKf4mWutEloEnOMtiw0=/7637390379_reingard-rg110141-tsentralnaya.jpg</picture>
@@ -526,7 +526,7 @@
     </offer>
     <offer id="3154022566" available="true">
       <url>https://cs4199358.prom.ua/p3154022566-reingard-rg110087-kronshtejn.html</url>
-      <price>600</price>
+      <price>990</price>
       <currencyId>UAH</currencyId>
       <categoryId>4</categoryId>
       <picture>https://images.prom.ua/iIT63hhaV7mSTyWlFr7DgO5u1PBa7awkKDnFBEMjz_A=/7637368438_reingard-rg110087-kronshtejn.jpg</picture>
@@ -551,7 +551,7 @@
     </offer>
     <offer id="3154451726" available="true">
       <url>https://cs4199358.prom.ua/p3154451726-reingard-rg110039-reshetka.html</url>
-      <price>1390</price>
+      <price>1370</price>
       <currencyId>UAH</currencyId>
       <categoryId>1</categoryId>
       <picture>https://images.prom.ua/qNoEkc23DiYwG2ykFDLwrqlrgz9_efWhXTPy1AkEuQY=/7637343593_reingard-rg110039-reshetka.jpg</picture>
@@ -579,7 +579,7 @@
     </offer>
     <offer id="3154461781" available="true">
       <url>https://cs4199358.prom.ua/p3154461781-reingard-rg110022-zaglushka.html</url>
-      <price>800</price>
+      <price>630</price>
       <currencyId>UAH</currencyId>
       <categoryId>2</categoryId>
       <picture>https://images.prom.ua/9iea4lbXeN7vG4A5b2bBCJEcdXg27tWa19hfGt4Iyoc=/7637335326_reingard-rg110022-zaglushka.jpg</picture>
@@ -654,7 +654,7 @@
     </offer>
     <offer id="3161166765" available="true">
       <url>https://cs4199358.prom.ua/p3161166765-reingard-rg110098-kronshtejn.html</url>
-      <price>2300</price>
+      <price>2590</price>
       <currencyId>UAH</currencyId>
       <categoryId>4</categoryId>
       <picture>https://images.prom.ua/mr6Kbub9HQOg-u-R8boKI7b59J8XP6os66DK3Ah8OQ8=/7639182063_reingard-rg110098-kronshtejn.jpg</picture>
@@ -679,7 +679,7 @@
     </offer>
     <offer id="3161169690" available="true">
       <url>https://cs4199358.prom.ua/p3161169690-reingard-rg110455-adapter.html</url>
-      <price>1490</price>
+      <price>1340</price>
       <currencyId>UAH</currencyId>
       <categoryId>8</categoryId>
       <picture>https://images.prom.ua/LkcuAdA1EVmWGiTfTsP45Mr-lg5KmUziQ9ZzKuP25CA=/7914875306_reingard-rg110455-adapter.jpg</picture>
@@ -729,7 +729,7 @@
     </offer>
     <offer id="3161173345" available="true">
       <url>https://cs4199358.prom.ua/p3161173345-reingard-rg110125-nakladka.html</url>
-      <price>1395</price>
+      <price>1750</price>
       <currencyId>UAH</currencyId>
       <categoryId>3</categoryId>
       <picture>https://images.prom.ua/F4OIlvJ4tG7vsPR4hDj3LCH51v3xdJ1qf_imQDpQiTs=/7639185822_reingard-rg110125-nakladka.jpg</picture>
@@ -1107,7 +1107,7 @@
     </offer>
     <offer id="3161179400" available="true">
       <url>https://cs4199358.prom.ua/p3161179400-reingard-rg110264-zaglushka.html</url>
-      <price>490</price>
+      <price>440</price>
       <currencyId>UAH</currencyId>
       <categoryId>2</categoryId>
       <picture>https://images.prom.ua/Oxwnv94erU1cbIJeUauJ1XbOcRliQqtEjn-rmsROkkE=/7639213745_reingard-rg110264-zaglushka.jpg</picture>
@@ -1208,7 +1208,7 @@
     </offer>
     <offer id="3161191220" available="true">
       <url>https://cs4199358.prom.ua/p3161191220-reingard-rg110336-karkas.html</url>
-      <price>2900</price>
+      <price>2590</price>
       <currencyId>UAH</currencyId>
       <categoryId>5</categoryId>
       <picture>https://images.prom.ua/3sGvtNblory1Bb06U3fxbind9V4PSxWtm9ClaMt8Dro=/7639250318_reingard-rg110336-karkas.jpg</picture>
@@ -1234,7 +1234,7 @@
     </offer>
     <offer id="3161193782" available="true">
       <url>https://cs4199358.prom.ua/p3161193782-reingard-rg110335-kreplenie.html</url>
-      <price>3200</price>
+      <price>2320</price>
       <currencyId>UAH</currencyId>
       <categoryId>4</categoryId>
       <picture>https://images.prom.ua/nyo5YeRBHrujiYSuz98pZFfaNbWGnujy9iLChJ7470w=/7639251044_reingard-rg110335-kreplenie.jpg</picture>
@@ -1260,7 +1260,7 @@
     </offer>
     <offer id="3161194574" available="true">
       <url>https://cs4199358.prom.ua/p3161194574-reingard-rg110334-kreplenie.html</url>
-      <price>3200</price>
+      <price>2320</price>
       <currencyId>UAH</currencyId>
       <categoryId>4</categoryId>
       <picture>https://images.prom.ua/nyo5YeRBHrujiYSuz98pZFfaNbWGnujy9iLChJ7470w=/7639251044_reingard-rg110334-kreplenie.jpg</picture>
@@ -1363,7 +1363,7 @@
     </offer>
     <offer id="3161194992" available="true">
       <url>https://cs4199358.prom.ua/p3161194992-reingard-rg110120-nizhnyaya.html</url>
-      <price>1950</price>
+      <price>2125</price>
       <currencyId>UAH</currencyId>
       <categoryId>1</categoryId>
       <picture>https://images.prom.ua/CEX2xE1paOy_EYvKlrKdoTVrKlL5Mc-u-4KFlkn3wiA=/7639256893_reingard-rg110120-nizhnyaya.jpg</picture>
@@ -1440,7 +1440,7 @@
     </offer>
     <offer id="3161202261" available="true">
       <url>https://cs4199358.prom.ua/p3161202261-reingard-rg110114-zaglushka.html</url>
-      <price>550</price>
+      <price>790</price>
       <currencyId>UAH</currencyId>
       <categoryId>2</categoryId>
       <picture>https://images.prom.ua/H0NcnuJWxrHnbkAKW8Hke_JFutF3hTEjn1lIUtMm8DA=/7639259035_reingard-rg110114-zaglushka.jpg</picture>
@@ -1466,7 +1466,7 @@
     </offer>
     <offer id="3161203882" available="true">
       <url>https://cs4199358.prom.ua/p3161203882-reingard-rg110113-zaglushka.html</url>
-      <price>550</price>
+      <price>790</price>
       <currencyId>UAH</currencyId>
       <categoryId>2</categoryId>
       <picture>https://images.prom.ua/H0NcnuJWxrHnbkAKW8Hke_JFutF3hTEjn1lIUtMm8DA=/7639259035_reingard-rg110113-zaglushka.jpg</picture>
@@ -1516,7 +1516,7 @@
     </offer>
     <offer id="3161204633" available="true">
       <url>https://cs4199358.prom.ua/p3161204633-reingard-rg110130-kreplenie.html</url>
-      <price>1080</price>
+      <price>1440</price>
       <currencyId>UAH</currencyId>
       <categoryId>7</categoryId>
       <picture>https://images.prom.ua/_hGeNPDsGJO08-5KLtnQ67J7RSIUqxNhT7_8nVkNXyk=/7639267482_reingard-rg110130-kreplenie.jpg</picture>
@@ -1641,13 +1641,13 @@
     </offer>
     <offer id="3161205105" available="true">
       <url>https://cs4199358.prom.ua/p3161205105-reingard-rg110388-kronshtejn.html</url>
-      <price>2200</price>
+      <price>2090</price>
       <currencyId>UAH</currencyId>
       <categoryId>7</categoryId>
       <picture>https://images.prom.ua/GBZXuzgP6-XoP-2RidCPf7rjgBw--BJSJSaVxzOy9P4=/7639280895_reingard-rg110388-kronshtejn.jpg</picture>
       <vendor>REINGARD</vendor>
       <article>51647443622</article>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
       <name>Кронштейн дополнительного радиатора правый верхний REINGARD RG110388 для BMW X5 G05 (51647443622)</name>
       <name_ua>Кронштейн додаткового радіатора правий верхній REINGARD RG110388 для BMW X5 G05 (51647443622)</name_ua>
       <description><![CDATA[<p>Кронштейн дополнительного радиатора правый верхний REINGARD RG110388 для автомобилей BMW X5 G05. Деталь устанавливается на штатное место без доработок и подходит для замены поврежденной, изношенной или отсутствующей запчасти.</p><ul><li>Производитель: REINGARD</li><li>Артикул производителя: RG110388</li><li>Каталожный номер (OEM): 51647443622</li><li>Тип запчасти: аналог</li><li>Состояние: новая</li></ul><p>Перед заказом рекомендуем сверить каталожный номер по VIN коду автомобиля.</p>]]></description>
@@ -1665,7 +1665,7 @@
     </offer>
     <offer id="3161205432" available="true">
       <url>https://cs4199358.prom.ua/p3161205432-reingard-rg110232-nakladka.html</url>
-      <price>2480</price>
+      <price>2990</price>
       <currencyId>UAH</currencyId>
       <categoryId>3</categoryId>
       <picture>https://images.prom.ua/Enb0daWKddyv1uRd-5KLScynOgYbCyWvpBKqVZP9EJY=/7639282251_reingard-rg110232-nakladka.jpg</picture>
@@ -1749,7 +1749,7 @@
       <picture>https://images.prom.ua/_4KIePyVvOc7srDxHFiNrkBnxLzJu_j0O6S6utK2te8=/7639284869_reingard-rg110083-kronshtejn.jpg</picture>
       <vendor>REINGARD</vendor>
       <article>51117421839</article>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
       <name>Кронштейн поперечины переднего бампера REINGARD RG110083 для BMW X5/X6/X7 G05/G06/G07 (51117421839)</name>
       <name_ua>Кронштейн поперечини переднього бампера REINGARD RG110083 для BMW X5/X6/X7 G05/G06/G07 (51117421839)</name_ua>
       <description><![CDATA[<p>Кронштейн поперечины переднего бампера REINGARD RG110083 для автомобилей BMW X5/X6/X7 G05/G06/G07. Деталь устанавливается на штатное место без доработок и подходит для замены поврежденной, изношенной или отсутствующей запчасти.</p><ul><li>Производитель: REINGARD</li><li>Артикул производителя: RG110083</li><li>Каталожный номер (OEM): 51117421839</li><li>Тип запчасти: аналог</li><li>Состояние: новая</li></ul><p>Перед заказом рекомендуем сверить каталожный номер по VIN коду автомобиля.</p>]]></description>
@@ -1769,7 +1769,7 @@
     </offer>
     <offer id="3161205931" available="true">
       <url>https://cs4199358.prom.ua/p3161205931-reingard-rg110090-poperechina.html</url>
-      <price>1950</price>
+      <price>1850</price>
       <currencyId>UAH</currencyId>
       <categoryId>5</categoryId>
       <picture>https://images.prom.ua/-K6Y2dWohLZSsXKMK2rToCiX6xQp_RruWXGmfnlA4eM=/7639285426_reingard-rg110090-poperechina.jpg</picture>
@@ -1819,7 +1819,7 @@
     </offer>
     <offer id="3161208062" available="true">
       <url>https://cs4199358.prom.ua/p3161208062-reingard-rg110380-kronshtejn.html</url>
-      <price>1200</price>
+      <price>1490</price>
       <currencyId>UAH</currencyId>
       <categoryId>7</categoryId>
       <picture>https://images.prom.ua/yGe3B8CDyruv8Ow6R7-jzMmTEmDM-Nn82AKDrL66sSo=/7639286641_reingard-rg110380-kronshtejn.jpg</picture>
@@ -1843,7 +1843,7 @@
     </offer>
     <offer id="3161209511" available="true">
       <url>https://cs4199358.prom.ua/p3161209511-reingard-rg110379-kronshtejn.html</url>
-      <price>1200</price>
+      <price>1350</price>
       <currencyId>UAH</currencyId>
       <categoryId>7</categoryId>
       <picture>https://images.prom.ua/yGe3B8CDyruv8Ow6R7-jzMmTEmDM-Nn82AKDrL66sSo=/7639286641_reingard-rg110379-kronshtejn.jpg</picture>
@@ -1867,7 +1867,7 @@
     </offer>
     <offer id="3171551029" available="true">
       <url>https://cs4199358.prom.ua/p3171551029-reingard-rg110344-zaglushka.html</url>
-      <price>690</price>
+      <price>640</price>
       <currencyId>UAH</currencyId>
       <categoryId>2</categoryId>
       <picture>https://images.prom.ua/feM2aOzDVsMOMSf9jOmkZX_VhxkE5Pok-KW03EoVSOw=/7659154892_reingard-rg110344-zaglushka.jpg</picture>
